@@ -4,8 +4,8 @@ Official download page for **Family Connect**, an Android application (Kotlin, F
 
 - Live site (after GitHub Pages is enabled): https://pc-0301.github.io/family-connect-download/
 - Repository: https://github.com/Pc-0301/family-connect-download
-- Release: `v1.0.0`, asset `FamilyConnect-v1.0.0.apk`
-- Direct download: https://github.com/Pc-0301/family-connect-download/releases/latest/download/FamilyConnect-v1.0.0.apk
+- Release: `v1.0.1`, asset `Family.Connect.V1.01.apk`
+- Direct download: https://github.com/Pc-0301/family-connect-download/releases/latest/download/Family.Connect.V1.01.apk
 
 The site is plain HTML5, CSS3 and vanilla JavaScript. It has no backend, no frameworks, no trackers and no paid services.
 
@@ -64,23 +64,23 @@ The site was not published automatically. Publishing is your decision.
 The download button points to the **latest** GitHub Release asset. Verify it is published:
 
 1. Open https://github.com/Pc-0301/family-connect-download/releases.
-2. Confirm the release `v1.0.0` is published (not a draft) and has the file **`FamilyConnect-v1.0.0.apk`** attached.
-3. Open https://github.com/Pc-0301/family-connect-download/releases/latest/download/FamilyConnect-v1.0.0.apk and confirm it downloads.
+2. Confirm the release `v1.0.1` is published (not a draft) and has the file **`Family.Connect.V1.01.apk`** attached.
+3. Open https://github.com/Pc-0301/family-connect-download/releases/latest/download/Family.Connect.V1.01.apk and confirm it downloads.
 
-If you rename the asset, update every occurrence of `FamilyConnect-v1.0.0.apk` in `index.html`, and the file size in the download section.
+If you rename the asset, update every occurrence of `Family.Connect.V1.01.apk` in `index.html`, and the file size in the download section.
 
 ### Verified on 4 December 2026
 
 | Check | Result |
 |---|---|
-| GitHub release `v1.0.0` | Published, not draft or pre-release |
-| Release asset | `FamilyConnect-v1.0.0.apk`, 12,736,359 bytes (12.7 MB) |
+| GitHub release `v1.0.1` | Published, not draft or pre-release |
+| Release asset | `Family.Connect.V1.01.apk`, 12,736,359 bytes (12.7 MB) |
 | Asset SHA-256 | `17956f36878a4af23c0371729f5dd8d7a8d45c2b98ff582f91e5087497396dff`, matches the local copy |
-| Direct URL `releases/latest/download/FamilyConnect-v1.0.0.apk` | Redirects (302) to the asset |
+| Direct URL `releases/latest/download/Family.Connect.V1.01.apk` | Redirects (302) to the asset |
 | Manifest (aapt) | Package `com.example.sem_iii`, versionName `1.0`, minSdk 24 (Android 7.0), targetSdk 35 |
-| `Family Connect.apk` | **Not present.** The actual asset name is `FamilyConnect-v1.0.0.apk`, so the site uses that name. |
+| `Family Connect.apk` | **Not present.** The actual asset name is `Family.Connect.V1.01.apk`, so the site uses that name. |
 
-Note the manifest declares `versionName 1.0` and `versionCode 1`, while the release tag is `v1.0.0`. The site displays "Version 1.0.0" as the release version.
+Note the manifest declares `versionName 1.0` and `versionCode 1`, while the release tag is `v1.0.1`. The site displays "Version 1.0.0" as the release version.
 
 ## 3. Verify the QR code
 
