@@ -18,3 +18,13 @@ const svg = await QRCode.toString(SITE_URL, {
 
 await writeFile(outFile, svg, 'utf8');
 console.log(`QR code written to ${outFile} for ${SITE_URL}`);
+
+// Large PNG copy for printing and presentation slides.
+const pngFile = join(here, '..', 'assets', 'qr-code.png');
+await QRCode.toFile(pngFile, SITE_URL, {
+  errorCorrectionLevel: 'M',
+  margin: 4,
+  scale: 20,
+  color: { dark: '#111111', light: '#FFFFFF' },
+});
+console.log(`QR PNG written to ${pngFile}`);

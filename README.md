@@ -27,10 +27,15 @@ family-connect-download/
 ├── assets/
 │   ├── logo.svg          App logo (also used as favicon source)
 │   ├── favicon.svg       Browser tab icon
-│   ├── qr-code.svg       REAL QR code encoding the GitHub Pages URL
+│   ├── qr-code.svg       REAL QR code encoding the GitHub Pages URL (vector)
+│   ├── qr-code.png       Same QR code as a large PNG for printing and slides
 │   └── screenshots/
 │       ├── home.jpg           Real screenshot: Home Screen
-│       └── group-details.jpg  Real screenshot: Group Details
+│       ├── group-details.jpg  Real screenshot: Group Details
+│       ├── favorites.jpg      Real screenshot: Favorites
+│       ├── emergency.jpg      Real screenshot: Emergency
+│       ├── settings.jpg       Real screenshot: Settings (phone number hidden)
+│       └── group-icons.jpg    Real screenshot: Group icons
 └── tools/                Optional build-time scripts (not needed to run the site)
     ├── package.json
     ├── generate-qr.mjs   Regenerates assets/qr-code.svg
@@ -113,9 +118,9 @@ to your real support address. Every "Contact" link on both pages reads this valu
 
 ## 5. Replace the screenshot placeholders (manual step)
 
-Two screenshots are real captures from the app. The Family Contacts, Favorites, Emergency and Settings slots are labelled placeholders.
+Six screenshots are real captures from the app. Only the Family Contacts slot is still a labelled placeholder.
 
-1. Add a screenshot to `assets/screenshots/`, for example `contacts.jpg`. Keep the original proportions (about 720 × 1613 for a phone screenshot).
+1. Add a screenshot to `assets/screenshots/`, for example `contacts.jpg`. Hide any phone numbers or personal details first, because the site is public. Keep the original proportions (about 720 × 1613 for a phone screenshot).
 2. In `index.html`, find the placeholder `<div class="phone-placeholder">` for that screen, and replace the whole `<div class="phone-placeholder" …>…</div>` with:
 
    ```html
