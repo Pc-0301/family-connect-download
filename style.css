@@ -851,3 +851,22 @@ p { margin: 0 0 1em; }
 .about-section { background: #161616; }
 
 .shot .phone { width: 100%; }
+
+/* ---------- Wide desktop screens: use the full page width ---------- */
+@media (min-width: 1200px) {
+  :root { --container: 1400px; }
+
+  /* Show every screenshot in a grid instead of a short side-scrolling strip. */
+  .gallery-controls { display: none; }
+  .gallery-track {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 40px 32px;
+    overflow: visible;
+    padding: 16px 0 8px;
+    margin: 0;
+  }
+  .shot { width: 100%; align-items: center; }
+  .shot .phone { width: min(280px, 100%); }
+  .shot figcaption { max-width: 280px; }
+}
