@@ -1,0 +1,15 @@
+{
+  "name": "family-connect-download-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build-time helpers for the Family Connect download website (QR generation and verification). Not needed to run the website.",
+  "scripts": {
+    "qr": "node generate-qr.mjs",
+    "verify-qr": "node verify-qr.mjs"
+  },
+  "devDependencies": {
+    "jsqr": "^1.4.0",
+    "pngjs": "^7.0.0",
+    "qrcode": "^1.5.4"
+  }
+}
